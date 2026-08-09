@@ -1,11 +1,12 @@
 import { NavLink, useLocation } from "react-router-dom";
-import { LayoutDashboard, TrendingUp, Brain, UserX, Bot } from "lucide-react";
+import { LayoutDashboard, TrendingUp, Brain, UserX, Bot, Star } from "lucide-react";
 
 const items = [
   { path: "/dashboard", icon: LayoutDashboard, label: "Overview" },
   { path: "/dashboard/trends", icon: TrendingUp, label: "Trends" },
   { path: "/dashboard/profit", icon: Brain, label: "Predict" },
   { path: "/dashboard/churn", icon: UserX, label: "Churn" },
+  { path: "/dashboard/clv", icon: Star, label: "CLV" },
   { path: "/dashboard/assistant", icon: Bot, label: "AI" },
 ];
 

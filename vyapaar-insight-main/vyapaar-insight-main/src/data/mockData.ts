@@ -219,6 +219,70 @@ export const aiQuickChips = [
   "Should I restock raw material?",
 ];
 
+// ===== CLV PREDICTION =====
+export const clvSummary = {
+  avg_clv: 18420,
+  total_predicted_revenue: 5526000,
+  max_clv: 84200,
+  total_customers: 300,
+  segment_counts: {
+    champion: 42,
+    loyal: 89,
+    at_risk: 114,
+    lost: 55,
+  },
+};
+
+export const clvTopCustomers = [
+  { rank: 1, customer_id: "CUST0244", name: "Ravi Sharma", segment: "Champion", rfm_score: 4.8, clv_predicted: 84200, total_spent: 31200, total_orders: 21 },
+  { rank: 2, customer_id: "CUST0203", name: "Priya Nair", segment: "Champion", rfm_score: 4.6, clv_predicted: 72800, total_spent: 22100, total_orders: 14 },
+  { rank: 3, customer_id: "CUST0089", name: "Arjun Patel", segment: "Champion", rfm_score: 4.5, clv_predicted: 68500, total_spent: 18700, total_orders: 12 },
+  { rank: 4, customer_id: "CUST0156", name: "Sunita Joshi", segment: "Loyal", rfm_score: 3.9, clv_predicted: 41200, total_spent: 9450, total_orders: 7 },
+  { rank: 5, customer_id: "CUST0312", name: "Mohan Das", segment: "Loyal", rfm_score: 3.7, clv_predicted: 36800, total_spent: 14200, total_orders: 9 },
+  { rank: 6, customer_id: "CUST0078", name: "Kavitha Reddy", segment: "Loyal", rfm_score: 3.4, clv_predicted: 29100, total_spent: 11800, total_orders: 8 },
+  { rank: 7, customer_id: "CUST0112", name: "Deepak Verma", segment: "Loyal", rfm_score: 3.2, clv_predicted: 24700, total_spent: 15230, total_orders: 9 },
+  { rank: 8, customer_id: "CUST0051", name: "Anjali Mehta", segment: "At Risk", rfm_score: 2.8, clv_predicted: 18400, total_spent: 8900, total_orders: 6 },
+  { rank: 9, customer_id: "CUST0087", name: "Ramesh Kumar", segment: "At Risk", rfm_score: 2.5, clv_predicted: 14200, total_spent: 6800, total_orders: 3 },
+  { rank: 10, customer_id: "CUST0045", name: "Fatima Sheikh", segment: "At Risk", rfm_score: 2.1, clv_predicted: 9800, total_spent: 8420, total_orders: 4 },
+];
+
+export const clvSegmentDonut = [
+  { name: "Champion", value: 42, color: "#6366F1" },
+  { name: "Loyal", value: 89, color: "#8B5CF6" },
+  { name: "At Risk", value: 114, color: "#F59E0B" },
+  { name: "Lost", value: 55, color: "#F43F5E" },
+];
+
+export const clvDistributionData = [
+  { range: "₹0–5k", count: 48 },
+  { range: "₹5–10k", count: 62 },
+  { range: "₹10–20k", count: 74 },
+  { range: "₹20–35k", count: 58 },
+  { range: "₹35–50k", count: 32 },
+  { range: "₹50k+", count: 26 },
+];
+
+export const clvTrendData = [
+  { month: "Jan", avgCLV: 14200 },
+  { month: "Feb", avgCLV: 14800 },
+  { month: "Mar", avgCLV: 13900 },
+  { month: "Apr", avgCLV: 15400 },
+  { month: "May", avgCLV: 16200 },
+  { month: "Jun", avgCLV: 17100 },
+  { month: "Jul", avgCLV: 17600 },
+  { month: "Aug", avgCLV: 16800 },
+  { month: "Sep", avgCLV: 18200 },
+  { month: "Oct", avgCLV: 19100 },
+  { month: "Nov", avgCLV: 19800 },
+  { month: "Dec", avgCLV: 18420 },
+];
+
+export const clvFeatureWeights = [
+  { feature: "Recency (days since last purchase)", weight: 40 },
+  { feature: "Frequency (total orders)", weight: 35 },
+  { feature: "Monetary (total spend)", weight: 25 },
+];
+
 // ===== HELPERS =====
 export function formatIndianCurrency(num: number): string {
   const abs = Math.abs(num);

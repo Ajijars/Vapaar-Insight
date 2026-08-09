@@ -9,6 +9,7 @@ import OverviewPage from "./pages/OverviewPage";
 import TrendAnalysisPage from "./pages/TrendAnalysisPage";
 import ProfitPredictionPage from "./pages/ProfitPredictionPage";
 import ChurnPredictionPage from "./pages/ChurnPredictionPage";
+import CLVPredictionPage from "./pages/CLVPredictionPage";
 import RevenueExpensePage from "./pages/RevenueExpensePage";
 import CashFlowPage from "./pages/CashFlowPage";
 import ProductionPlanningPage from "./pages/ProductionPlanningPage";
@@ -41,6 +42,7 @@ const App = () => (
             <Route path="trends" element={<TrendAnalysisPage />} />
             <Route path="profit" element={<ProfitPredictionPage />} />
             <Route path="churn" element={<ChurnPredictionPage />} />
+            <Route path="clv" element={<CLVPredictionPage />} />
             <Route path="revenue" element={<RevenueExpensePage />} />
             <Route path="cashflow" element={<CashFlowPage />} />
             <Route path="production" element={<ProductionPlanningPage />} />

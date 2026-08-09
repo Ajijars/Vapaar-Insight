@@ -2,8 +2,8 @@ import { useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import {
   LayoutDashboard, TrendingUp, Brain, UserX, IndianRupee,
-  ArrowLeftRight, Factory, Package, Users, Bot, Settings,
-  ChevronLeft, ChevronRight
+  ArrowLeftRight, Factory, Package, Bot, Settings,
+  ChevronLeft, ChevronRight, Star
 } from "lucide-react";
 import { Logo } from "@/components/ui/logo";
 
@@ -12,6 +12,7 @@ const navItems = [
   { path: "/dashboard/trends", icon: TrendingUp, label: "Trend Analysis" },
   { path: "/dashboard/profit", icon: Brain, label: "Profit Prediction" },
   { path: "/dashboard/churn", icon: UserX, label: "Churn Risk" },
+  { path: "/dashboard/clv", icon: Star, label: "CLV Prediction" },
   { path: "/dashboard/revenue", icon: IndianRupee, label: "Revenue & Expenses" },
   { path: "/dashboard/cashflow", icon: ArrowLeftRight, label: "Cash Flow" },
   { path: "/dashboard/production", icon: Factory, label: "Production Planning" },
